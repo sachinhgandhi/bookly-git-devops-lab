@@ -3,7 +3,10 @@ name = "bookly"
 version = "0.1.0"
 requires-python = ">=3.12.8"
 dependencies = [
+    "alembic>=1.20.1",
     "fastapi>=0.170.6",
+    "psycopg[binary]>=3.3.11",
+    "sqlmodel>=0.0.69",
     "uvicorn>=0.58.0",
 ]
 
