@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from app.book_write import router as book_write_router
 from app.book_read import router as book_read_router
+from app.book_write import router as book_write_router
 
 app = FastAPI(title="Bookly API")
 
